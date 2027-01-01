@@ -6,7 +6,7 @@ import pandas as pd
 from flask import Flask, render_template_string, request
 
 app = Flask(__name__)
-model = joblib.load(Path(__file__).with_name('decision_tree.pkl'))
+model = joblib.load(Path(__file__).with_name('Decision_tree.pkl'))
 YES_NO = [(0, 'No'), (1, 'Yes')]
 PROGRAMS = [(i, f'Program {i}') for i in range(8)]
 GROUPS = {
